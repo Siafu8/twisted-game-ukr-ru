@@ -1,0 +1,423 @@
+# en ⇒ ru ⇒ uk. \n — перенос строки. Метки X, [KEYBIND…], {0} не трогать.
+## Загадки: названия
+The Break In ⇒ Проникновение ⇒ Проникнення
+A-maze-ing ⇒ Лабиринтересно ⇒ Лабіринтересно
+Imprisonment ⇒ Заточение ⇒ Ув’язнення
+Trapped ⇒ Западня ⇒ Пастка
+Deluded ⇒ В плену иллюзий ⇒ У полоні ілюзій
+The Hallway ⇒ Коридор ⇒ Коридор
+Writings On The Wall ⇒ Письмена на стене ⇒ Письмена на стіні
+The Labyrinth ⇒ Лабиринт ⇒ Лабіринт
+The Puppet Show ⇒ Кукольный театр ⇒ Ляльковий театр
+The Silent Stalker ⇒ Безмолвный преследователь ⇒ Безмовний переслідувач
+Into the Depths ⇒ В глубину ⇒ У глибину
+Death room ⇒ Комната смерти ⇒ Кімната смерті
+Admiral’s Gambit ⇒ Гамбит адмирала ⇒ Гамбіт адмірала
+The Reunion ⇒ Воссоединение ⇒ Возз’єднання
+The Finale ⇒ Финал ⇒ Фінал
+1 - The break in ⇒ 1 – Проникновение ⇒ 1 – Проникнення
+2 - A-maze-ing ⇒ 2 – Лабиринтересно ⇒ 2 – Лабіринтересно
+3 - Inprisonment ⇒ 3 – Заточение ⇒ 3 – Ув’язнення
+4 - Trapped ⇒ 4 – Западня ⇒ 4 – Пастка
+5 - Deluded ⇒ 5 – В плену иллюзий ⇒ 5 – У полоні ілюзій
+6 - The hallway ⇒ 6 – Коридор ⇒ 6 – Коридор
+7 - Writings on the wall ⇒ 7 – Письмена на стене ⇒ 7 – Письмена на стіні
+8 - The labyrinth ⇒ 8 – Лабиринт ⇒ 8 – Лабіринт
+9 - Puppet show ⇒ 9 – Кукольный театр ⇒ 9 – Ляльковий театр
+10 - The library ⇒ 10 – Библиотека ⇒ 10 – Бібліотека
+11 - Cave exploration ⇒ 11 – В пещерах ⇒ 11 – У печерах
+12 - Death room ⇒ 12 – Комната смерти ⇒ 12 – Кімната смерті
+13 - Mirror mirror ⇒ 13 – Свет мой, зеркальце ⇒ 13 – Люстерко, люстерко
+14 - The reunion ⇒ 14 – Воссоединение ⇒ 14 – Возз’єднання
+15 - The finale ⇒ 15 – Финал ⇒ 15 – Фінал
+## Надписи в поместье
+the beginning ⇒ начало ⇒ початок
+the end ⇒ конец ⇒ кінець
+exit ⇒ выход ⇒ вихід
+puppet show ⇒ кукольный театр ⇒ ляльковий театр
+can you trust each other? ⇒ вы доверяете друг другу? ⇒ ви довіряєте одне одному?
+he can hear you ⇒ он тебя слышит ⇒ він тебе чує
+she can hear you ⇒ она тебя слышит ⇒ вона тебе чує
+only in the dark will the true message shine ⇒ лишь во тьме засияет истинное послание ⇒ лише в пітьмі засяє справжнє послання
+the answers await within the hands of time ⇒ ответы укажут стрелки времени ⇒ відповіді вкажуть стрілки часу
+the figure skulking in the shadows shall be your eternal damnation. ⇒ тот, кто таится в тени, – ваше вечное проклятие. ⇒ той, хто криється в тіні, стане вашим вічним прокляттям.
+let's play\nyes = no ⇒ поиграем\nда = нет ⇒ пограймо\nтак = ні
+describe the symbols ⇒ опишите символы ⇒ опишіть символи
+CODE\nA-C-B-D ⇒ КОД\nA-C-B-D ⇒ КОД\nA-C-B-D
+READ SILENTLY!\n\nYou've woken up with electrified collars. Shock them by pressing ⇒ ЧИТАЙ ПРО СЕБЯ!\n\nВы очнулись в электрошоковых ошейниках. Чтобы ударить напарника током, нажми ⇒ ЧИТАЙ ПОДУМКИ!\n\nВи прийшли до тями в електрошокових нашийниках. Щоб ударити напарника струмом, натисни
+READ SILENTLY!\n\nYou've woken up with electrified collars. Shock them by pressing Q ⇒ ЧИТАЙ ПРО СЕБЯ!\n\nВы очнулись в электрошоковых ошейниках. Чтобы ударить напарника током, нажми Q ⇒ ЧИТАЙ ПОДУМКИ!\n\nВи прийшли до тями в електрошокових нашийниках. Щоб ударити напарника струмом, натисни Q
+## Морской бой: координаты латиницей, ответы не меняются
+command center 7 ⇒ командный центр (C) 7 ⇒ командний центр (C) 7
+precision strike! ⇒ точный удар! ⇒ точний удар!
+The room name holds a precise strike. ⇒ Точный удар скрыт в названии комнаты. ⇒ Точний удар приховано в назві кімнати.
+The journey reveals one precise strike. ⇒ Путь укажет один точный удар. ⇒ Шлях укаже один точний удар.
+The correct match reveals one precise strike. ⇒ Верная пара укажет один точный удар. ⇒ Правильна пара вкаже один точний удар.
+Matching colors reveals a precise strike. ⇒ Совпавшие цвета укажут точный удар. ⇒ Однакові кольори вкажуть точний удар.
+Three precise strikes to slip past the cheating Eye. Five boats down to claim the win. ⇒ Три точных удара,\nчтобы обойти\nплутоватый Глаз.\nПять потопленных\nкораблей,\nчтобы победить. ⇒ Три точні удари, щоб обійти Око, яке шахраює. П’ять потоплених кораблів, щоб перемогти.
+Shipment Log – Cargo List ⇒ Опись груза ⇒ Опис вантажу
+- ? Wooden Barrels: Biological Waste\n- 4 Red Metal Barrels: Dangerous Chemicals\n- 5 Grey Metal Barrels: Fuel\n\n\nThe amount of (B)iological waste reveals one precise strike. ⇒ - ? деревянных бочек: биологические отходы (B)\n- 4 красные железные бочки: опасные химикаты\n- 5 серых железных бочек: топливо\n\n\nКоличество биологических отходов (B) укажет один точный удар. ⇒ - ? дерев’яних бочок: біологічні відходи (B)\n- 4 червоні залізні бочки: небезпечні хімікати\n- 5 сірих залізних бочок: пальне\n\n\nКількість біологічних відходів (B) укаже один точний удар.
+## Маршруты по клеткам: направления и числа точно как в оригинале.
+# Имена латиницей: первая буква имени — столбец поля (Beatrice = B, Iris = I). В кириллице загадка не решается.
+Beatrice the brave began her journey at the top of the world ⇒ Храбрая Beatrice начала свой путь на вершине мира ⇒ Хоробра Beatrice почала свій шлях на вершині світу
+She walked down three valleys ⇒ Она спустилась на три долины ⇒ Вона спустилася на три долини
+She met Eric by the river ⇒ У реки она встретила Eric ⇒ Біля річки вона зустріла Eric
+She met Charles by the river ⇒ У реки она встретила Charles ⇒ Біля річки вона зустріла Charles
+Together, they marched south for three days ⇒ Вместе они три дня шли на юг ⇒ Разом ішли\nтри дні\nна південь
+Evelyn stood on the mountains peak ⇒ Evelyn стояла на вершине горы ⇒ Evelyn стояла на вершині гори
+She climbed four hills east ⇒ Она одолела четыре холма, идя на восток ⇒ Вона здолала чотири пагорби, йдучи на схід
+She met Fiona waving and went west ⇒ Она увидела, как ей машет Fiona, и пошла на запад ⇒ Вона побачила, як їй махає Fiona, і пішла на захід
+Together, they walked south until the end ⇒ Вместе они шли на юг до самого конца ⇒ Разом вони йшли на південь до самого кінця
+Harold started in the north ⇒ Harold отправился в путь с севера ⇒ Harold вирушив у путь із півночі
+He sailed south for four days ⇒ Он четыре дня плыл на юг ⇒ Він чотири дні плив на південь
+He saw Iris signaling and sailed to her ⇒ Он заметил сигналы Iris и поплыл к ней ⇒ Він помітив сигнали Iris і поплив до неї
+Together, they sailed two days south. ⇒ Вместе они два дня плыли на юг. ⇒ Разом вони два дні пливли на південь.
+Frank started in the southern region ⇒ Frank отправился в путь из южных краёв ⇒ Frank вирушив у путь із південних країв
+He went north for three days ⇒ Он три дня шёл на север ⇒ Він три дні йшов на північ
+He found Joanne and ran east to her ⇒ Он увидел Joanne и побежал к ней на восток ⇒ Він побачив Joanne й побіг до неї на схід
+Together, they traveled north for five steps to the ancient ruins ⇒ Вместе они прошли пять шагов на север, к древним руинам ⇒ Разом вони пройшли п’ять кроків на північ, до стародавніх руїн
+Gabriel dreamed of treasures at the bottom of the sea ⇒ Gabriel грезил о сокровищах на дне морском ⇒ Gabriel марив скарбами на дні морському
+He swam north for six days ⇒ Он шесть дней плыл на север ⇒ Він шість днів плив на північ
+He saw a light and stood there observing it. ⇒ Он увидел свет и замер, глядя на него. ⇒ Він побачив світло й завмер, дивлячись на нього.
+The light guided him south for three days to the sunken ship ⇒ Свет три дня вёл его на юг, к затонувшему кораблю ⇒ Світло три дні вело його на південь, до затонулого корабля
+## Стих-шифр: оригинал остаётся, перевод — отдельной строкой ниже (в моде)
+[1] burglars sneaked into a manor\n[2] only to discover a twisted game.\n[3] they struggled to solve cryptic puzzles.\n[4] with dawn breaking,\n[5] they realized their fate,\n[6] forever trapped in a sinister game. ⇒ [1] Пока зов луны манил воров в особняк,\n[2] Они нашли кошмарную игру внутри.\n[3] И загадки пылали огнём в центре дома.\n[4] Тусклый лик новой зари заглянул в окно,\n[5] И час судеб настал.\n[6] Суд рока навсегда лишил их свободы. ⇒ [1] Поки зло приспало дім, злодії влізли в маєток.\n[2] Однак усі кошмари ожили в божевільній грі.\n[3] І загадок повінь обняла розум.\n[4] Посинів лик нового дня,\n[5] І час зупинився.\n[6] Підйому нема з ями лихої гри.
+## Подвал
+Shadows close behind; the road ahead is all that remains. ⇒ Тени смыкаются позади. Осталась только дорога вперёд. ⇒ Тіні змикаються позаду. Лишилася тільки дорога вперед.
+Forward beckons, backward fades—choice is an illusion. ⇒ Путь вперёд манит, путь назад тает. Выбор – лишь иллюзия. ⇒ Шлях уперед вабить, шлях назад тане. Вибір – лише ілюзія.
+You step ahead, yet the past has already vanished. ⇒ Ты делаешь шаг, а прошлого уже нет. ⇒ Ти робиш крок, а минулого вже немає.
+Behind you, silence. Ahead, a whisper of something more. ⇒ Позади тишина. Впереди шёпот чего-то большего. ⇒ Позаду тиша. Попереду шепіт чогось більшого.
+Step forward, and let the unknown decide your fate. ⇒ Шагни вперёд, и пусть неизвестность решит твою судьбу. ⇒ Ступи вперед, і хай невідомість вирішить твою долю.
+The moment lingers, the path calls. You have already chosen. ⇒ Мгновение тянется, путь зовёт. Выбор уже сделан. ⇒ Мить тягнеться, шлях кличе. Вибір уже зроблено.
+Behind you, nothing. Ahead, everything. ⇒ Позади ничего. Впереди всё. ⇒ Позаду нічого. Попереду все.
+The air hums with whispers. There is no back, only beyond ⇒ Воздух гудит от шёпота. Пути назад нет, есть лишь то, что за гранью ⇒ Повітря гуде від шепоту. Шляху назад немає, є лише те, що за межею
+## Финал
+You thought it was over? ⇒ Думали, всё кончено? ⇒ Думали, усе скінчено?
+The game has just begun. ⇒ Игра только началась. ⇒ Гра щойно почалася.
+Hello, Stacy and chad.\r \nWelcome to your final challenge.\r\n\r\nThis trial will define your legacy.\r\nListen closely—there are no second chances.\r\n\r\nBefore you lies a shotgun.\r\nInside it: a single bullet.\r\nThe last key to freedom.\r\n\r\nPull the trigger.\r \nEnd your partner’s life... and walk free.\r\tHesitate and this chamber becomes your tomb.\r\n\r\nThe coundown has begun. \r\nTime do decide who dies. ⇒ Здравствуйте, Стейси и Чад.\nДобро пожаловать на последнее испытание.\n\nОно решит, какими вас запомнят.\nСлушайте внимательно: второго шанса не будет.\n\nПеред вами дробовик.\nВ нём один патрон.\nПоследний ключ к свободе.\n\nНажмите на спуск.\nОборвите жизнь напарника… и уходите на волю.\nПромедлите, и эта комната станет вашей могилой.\n\nОтсчёт пошёл.\nПора решать, кто умрёт. ⇒ Вітаю, Стейсі й Чаде.\nЛаскаво прошу на останнє випробування.\n\nВоно вирішить, якими вас запам’ятають.\nСлухайте уважно: другого шансу не буде.\n\nПеред вами дробовик.\nУ ньому один набій.\nОстанній ключ до свободи.\n\nНатисніть на спуск.\nОбірвіть життя напарника… і йдіть на волю.\nЗабаритеся, і ця кімната стане вашою могилою.\n\nВідлік почався.\nЧас вирішувати, хто помре.
+In the fading light, you sit side by side, choosing solidarity over survival. ⇒ В гаснущем свете вы сидите плечом к плечу. Вы выбрали верность, а не спасение. ⇒ У згасному світлі ви сидите пліч-о-пліч. Ви обрали вірність, а не порятунок.
+As the world crumbles, peace washes over you. No more running, no more fear. ⇒ Мир рушится, а вас накрывает покой. Больше не нужно бежать. Больше не нужно бояться. ⇒ Світ руйнується, а вас огортає спокій. Більше не треба тікати. Більше не треба боятися.
+Together, you rest, unbound by fate, as darkness gently embraces you both. ⇒ Вы засыпаете вместе, неподвластные судьбе, и тьма бережно обнимает вас обоих. ⇒ Ви засинаєте разом, непідвладні долі, і темрява лагідно обіймає вас обох.
+## Смерть
+No one ever died that way before... until now. ⇒ Так ещё никто не умирал… до этой минуты. ⇒ Так іще ніхто не помирав… до цієї миті.
+Congratulations on finding the quickest way to game over. ⇒ Поздравляю, ты нашёл кратчайший путь к проигрышу. ⇒ Вітаю, знайдено найкоротший шлях до поразки.
+In another universe, you might have survived that. ⇒ В другой вселенной это можно было бы пережить. ⇒ В іншому всесвіті це можна було б пережити.
+Next time, maybe try closing your eyes and pressing buttons randomly. ⇒ В следующий раз попробуй закрыть глаза и жать на что попало. ⇒ Наступного разу спробуй заплющити очі й тиснути на що завгодно.
+Nice try! Maybe next time you'll surprise me. ⇒ Неплохо! Может, в следующий раз ты меня удивишь. ⇒ Непогано! Може, наступного разу ти мене здивуєш.
+This isn't just a game over; it's a game under, around, and through. ⇒ Это не просто конец игры. Это конец сверху, снизу и насквозь. ⇒ Це не просто кінець гри. Це кінець згори, знизу й наскрізь.
+You found a creative way to meet your doom. ⇒ Какой творческий подход к собственной гибели. ⇒ Який творчий підхід до власної загибелі.
+You made that look almost effortless... in the wrong way. ⇒ Вышло почти без усилий… жаль, что не туда. ⇒ Вийшло майже без зусиль… шкода, що не туди.
+Your demise was... expected. ⇒ Твоя кончина была… ожидаемой. ⇒ Твоя кончина була… очікуваною.
+You’ve truly mastered the art of unexpected outcomes. ⇒ Искусство неожиданных развязок освоено в совершенстве. ⇒ Мистецтво несподіваних розв’язок опановано досконало.
+Bravo! You've successfully reached the end of your adventure. ⇒ Браво! Твоё приключение успешно подошло к концу. ⇒ Браво! Твоя пригода успішно добігла кінця.
+## Загрузка
+Buddy up and say goodbye to solo escapes! Inseparable friends, rejoice! ⇒ Берите друга и забудьте о побегах в одиночку! Неразлучные, ликуйте! ⇒ Беріть друга й забудьте про втечі наодинці! Нерозлучні, радійте!
+Escape clause? Not when friendship keeps you bound in this game! ⇒ Пункт о досрочном выходе? Не в договоре о дружбе! ⇒ Пункт про дострокове звільнення? Не в договорі про дружбу!
+Escape plans? Not with your friend holding you back! Embrace the bond! ⇒ План побега? Только не с таким другом на шее! Цените эту связь! ⇒ План утечі? Тільки не з таким другом на шиї! Цінуйте цей зв’язок!
+Friendship's the lock, and escape's the forgotten dream in this game! ⇒ В этой игре дружба – замок, а побег – забытая мечта! ⇒ У цій грі дружба – замок, а втеча – забута мрія!
+In this game, friendship means never escaping your buddy's company. Enjoy! ⇒ Здесь дружба означает, что от друга никуда не деться. Наслаждайтесь! ⇒ Тут дружба означає, що від друга нікуди не подітися. Насолоджуйтеся!
+In this game, it's teamwork to the extreme. Escape isn't on the table! ⇒ Командная работа на пределе. Побег не предлагать! ⇒ Командна робота на межі. Втечу не пропонувати!
+Locked in with your friend: where escape is just a distant fantasy! ⇒ Взаперти с другом: побег остаётся далёкой фантазией! ⇒ Під замком із другом: утеча лишається далекою фантазією!
+No exits, no solo moves, just you and your friend, forever linked! Escape? Nope! ⇒ Ни выходов, ни ходов в одиночку, только вы с другом, навеки вместе! Побег? Не-а! ⇒ Ні виходів, ні ходів наодинці, лише ви з другом, навіки разом! Утеча? Та ні!
+Welcome to the 'Friends Forever' game: where escape is just wishful thinking! ⇒ Добро пожаловать в игру «Друзья навек», где о побеге можно только мечтать! ⇒ Ласкаво просимо до гри «Друзі навік», де про втечу можна лише мріяти!
+Who needs freedom when you've got a friend glued to your side? Escape? Not happening! ⇒ Зачем свобода, когда к тебе приклеен друг? Побег? Даже не надейтесь! ⇒ Навіщо свобода, коли до тебе приклеєний друг? Утеча? Навіть не сподівайтеся!
+## Подсказки
+Tip: Press X to use the zoom feature. ⇒ Подсказка: нажмите X, чтобы приблизить изображение. ⇒ Підказка: натисніть X, щоб наблизити зображення.
+Press X to interact with objects. ⇒ Нажмите X, чтобы взаимодействовать с предметами. ⇒ Натисніть X, щоб взаємодіяти з предметами.
+Press X to talk to your buddy! ⇒ Нажмите X, чтобы поговорить с напарником! ⇒ Натисніть X, щоб поговорити з напарником!
+Press X to toggle Walkie Talkie! ⇒ Нажмите X, чтобы включить или выключить рацию! ⇒ Натисніть X, щоб увімкнути або вимкнути рацію!
+Tip: Press X to run faster! ⇒ Подсказка: нажмите X, чтобы бежать быстрее! ⇒ Підказка: натисніть X, щоб бігти швидше!
+Press X to toggle the flashlight. ⇒ Нажмите X, чтобы включить или выключить фонарик. ⇒ Натисніть X, щоб увімкнути або вимкнути ліхтарик.
+press f for flashlight ⇒ F – фонарик ⇒ F – ліхтарик
+Your character has voice lines. Press [KEYBIND] to release the sass. ⇒ У вашего персонажа есть реплики. Нажмите [KEYBIND], чтобы съязвить. ⇒ Ваш персонаж має репліки. Натисніть [KEYBIND], щоб дошкулити словом.
+Quick Useful Keybinds\n\n• Interact – [KEYBIND_I]\n• Flashlight – [KEYBIND_F]\n• Voice Line – [KEYBIND_VL]\n\nMore in Options. ⇒ Полезные клавиши\n\n• Взаимодействие – [KEYBIND_I]\n• Фонарик – [KEYBIND_F]\n• Реплика – [KEYBIND_VL]\n\nОстальное в настройках. ⇒ Корисні клавіші\n\n• Взаємодія – [KEYBIND_I]\n• Ліхтарик – [KEYBIND_F]\n• Репліка – [KEYBIND_VL]\n\nРешта в налаштуваннях.
+The door is locked. A key is needed ⇒ Дверь заперта. Нужен ключ ⇒ Двері замкнено. Потрібен ключ
+The door is locked ⇒ Дверь заперта ⇒ Двері замкнено
+Door's locked ⇒ Дверь заперта ⇒ Двері замкнено
+The door is locked. The key doesn't fit. ⇒ Дверь заперта. Ключ не подходит. ⇒ Двері замкнено. Ключ не підходить.
+Press 'Esc' to hide the note ⇒ Esc – убрать записку ⇒ Esc – сховати записку
+Move camera with movement keys.\n'ESC' to exit. ⇒ Камера двигается клавишами движения.\nEsc – выход. ⇒ Камера рухається клавішами руху.\nEsc – вихід.
+enter code ⇒ введите код ⇒ введіть код
+ENTER ⇒ ВВОД ⇒ ВВІД
+CLEAR ⇒ СБРОС ⇒ СТЕРТИ
+wrong code ⇒ неверный код ⇒ неправильний код
+WRONG CODE! ⇒ НЕВЕРНЫЙ КОД! ⇒ НЕПРАВИЛЬНИЙ КОД!
+Player has respawned ⇒ Игрок вернулся ⇒ Гравець повернувся
+Player is respawning... ⇒ Игрок возвращается… ⇒ Гравець повертається…
+## Реплики
+Yes ⇒ Да ⇒ Так
+No ⇒ Нет ⇒ Ні
+Good job ⇒ Молодец ⇒ Молодець
+What? ⇒ Что? ⇒ Що?
+Gross ⇒ Гадость ⇒ Гидота
+Found it! ⇒ Есть! ⇒ Є!
+Hello ⇒ Привет ⇒ Привіт
+Good Bye ⇒ Пока ⇒ Бувай
+Thank you ⇒ Спасибо ⇒ Дякую
+Hurry ⇒ Быстрее ⇒ Швидше
+Haha ⇒ Ха-ха ⇒ Ха-ха
+Spit ⇒ Плюнуть ⇒ Плюнути
+Quiet ⇒ Тише ⇒ Тихо
+## Меню и лобби
+Start ⇒ Играть ⇒ Грати
+Options ⇒ Настройки ⇒ Налаштування
+Credits ⇒ Авторы ⇒ Автори
+Exit ⇒ Выход ⇒ Вихід
+MENU ⇒ МЕНЮ ⇒ МЕНЮ
+SETTINGS ⇒ НАСТРОЙКИ ⇒ НАЛАШТУВАННЯ
+main menu ⇒ главное меню ⇒ головне меню
+back to menu ⇒ вернуться в меню ⇒ повернутися в меню
+exit menu ⇒ закрыть меню ⇒ закрити меню
+Back ⇒ Назад ⇒ Назад
+Continue ⇒ Продолжить ⇒ Продовжити
+Cancel ⇒ Отмена ⇒ Скасувати
+Confirm ⇒ Подтвердить ⇒ Підтвердити
+Apply ⇒ Применить ⇒ Застосувати
+Submit ⇒ Отправить ⇒ Надіслати
+OK! ⇒ ОК! ⇒ ОК!
+Default ⇒ По умолчанию ⇒ Типово
+Create game ⇒ Создать игру ⇒ Створити гру
+JOIN GAME ⇒ ВОЙТИ ⇒ УВІЙТИ
+Start game ⇒ Начать игру ⇒ Почати гру
+leave game ⇒ покинуть игру ⇒ покинути гру
+Leave Game? ⇒ Выйти из игры? ⇒ Вийти з гри?
+Are you sure you want to leave the game? Leaving will end the game for all players. ⇒ Точно выйти из игры? Она закончится для всех игроков. ⇒ Точно вийти з гри? Вона закінчиться для всіх гравців.
+leave lobby ⇒ покинуть лобби ⇒ покинути лобі
+Lobby ⇒ Лобби ⇒ Лобі
+Players ⇒ Игроки ⇒ Гравці
+connected players ⇒ игроки в лобби ⇒ гравці в лобі
+waiting ⇒ ожидание ⇒ очікування
+refresh ⇒ обновить ⇒ оновити
+friends ⇒ друзья ⇒ друзі
+All ⇒ Все ⇒ Усі
+public ⇒ открытая ⇒ відкрита
+private ⇒ закрытая ⇒ закрита
+PRIVACY: ⇒ ДОСТУП: ⇒ ДОСТУП:
+LANGUAGE: ⇒ ЯЗЫК: ⇒ МОВА:
+Language ⇒ Язык ⇒ Мова
+GAME NAME: ⇒ НАЗВАНИЕ: ⇒ НАЗВА:
+Game name ⇒ Название игры ⇒ Назва гри
+PASSWORD: ⇒ ПАРОЛЬ: ⇒ ПАРОЛЬ:
+Write password... ⇒ Введите пароль… ⇒ Введіть пароль…
+Enter text... ⇒ Введите текст… ⇒ Введіть текст…
+wrong password ⇒ неверный пароль ⇒ неправильний пароль
+Select puzzle ⇒ Выбор испытания ⇒ Вибір випробування
+Play as Stacy ⇒ Играть за Стейси ⇒ Грати за Стейсі
+Play as Chad ⇒ Играть за Чада ⇒ Грати за Чада
+STACY ⇒ СТЕЙСИ ⇒ СТЕЙСІ
+CHAD ⇒ ЧАД ⇒ ЧАД
+Loading game ⇒ Загрузка ⇒ Завантаження
+Loading game... ⇒ Загрузка… ⇒ Завантаження…
+Launching Game... ⇒ Запуск игры… ⇒ Запуск гри…
+Entering Lobby... ⇒ Вход в лобби… ⇒ Вхід до лобі…
+Could not join lobby ⇒ Не удалось войти в лобби ⇒ Не вдалося ввійти до лобі
+Could not join lobby :( ⇒ Не удалось войти в лобби :( ⇒ Не вдалося ввійти до лобі :(
+Lobby Creation Failed ⇒ Не удалось создать лобби ⇒ Не вдалося створити лобі
+Game was cancelled ⇒ Игра отменена ⇒ Гру скасовано
+Game has already started ⇒ Игра уже началась ⇒ Гра вже почалася
+Something went wrong trying to join lobby. Please try again. ⇒ Не получилось войти в лобби. Попробуйте ещё раз. ⇒ Не вийшло ввійти до лобі. Спробуйте ще раз.
+We hit a snag while creating your lobby. Please try again. If the issue persists, double-check your internet connection or Steam status. ⇒ При создании лобби что-то пошло не так. Попробуйте ещё раз. Если не поможет, проверьте интернет и состояние Steam. ⇒ Під час створення лобі щось пішло не так. Спробуйте ще раз. Якщо не допоможе, перевірте інтернет і стан Steam.
+The game session has ended. The host has shut down the server. Please wait for the host to restart the game or find another session to join. ⇒ Сеанс завершён: создатель закрыл игру. Подождите, пока он начнёт заново, или найдите другую игру. ⇒ Сеанс завершено: творець закрив гру. Зачекайте, доки він почне знову, або знайдіть іншу гру.
+You have been disconnected from the game. The host has removed you from the session. ⇒ Вы отключены: создатель игры исключил вас. ⇒ Вас від’єднано: творець гри вилучив вас.
+A member in this room has blocked you. ⇒ Один из игроков в этой комнате заблокировал вас. ⇒ Хтось із гравців у цій кімнаті заблокував вас.
+You have blocked a member in this room. ⇒ Вы заблокировали одного из игроков в этой комнате. ⇒ Ви заблокували когось із гравців у цій кімнаті.
+You are banned from this room. ⇒ Вам закрыт доступ в эту комнату. ⇒ Вам закрито доступ до цієї кімнати.
+You are not allowed to enter this room. ⇒ Вам нельзя войти в эту комнату. ⇒ Вам не можна ввійти до цієї кімнати.
+Rate limit exceeded. Please try again later. ⇒ Слишком много попыток. Попробуйте позже. ⇒ Забагато спроб. Спробуйте пізніше.
+## Настройки
+General ⇒ Общие ⇒ Загальні
+Controls ⇒ Управление ⇒ Керування
+Audio ⇒ Звук ⇒ Звук
+Graphics ⇒ Графика ⇒ Графіка
+UI & Accessibility ⇒ Интерфейс и доступность ⇒ Інтерфейс і доступність
+Display Settings ⇒ Экран ⇒ Екран
+Visual Quality Settings ⇒ Качество изображения ⇒ Якість зображення
+Graphic settings ⇒ Настройки графики ⇒ Налаштування графіки
+audio settings ⇒ настройки звука ⇒ налаштування звуку
+World Settings ⇒ Мир ⇒ Світ
+Seasonal Events ⇒ Сезонные события ⇒ Сезонні події
+Movement ⇒ Движение ⇒ Рух
+interactions ⇒ взаимодействие ⇒ взаємодія
+Social ⇒ Общение ⇒ Спілкування
+Mouse ⇒ Мышь ⇒ Миша
+Voice Chat ⇒ Голосовой чат ⇒ Голосовий чат
+Voicechat ⇒ Голосовой чат ⇒ Голосовий чат
+Fullscreen ⇒ Полный экран ⇒ Повний екран
+Windowed ⇒ В окне ⇒ У вікні
+display mode ⇒ режим экрана ⇒ режим екрана
+resolution ⇒ разрешение ⇒ роздільна здатність
+Brightness ⇒ Яркость ⇒ Яскравість
+Shadows ⇒ Тени ⇒ Тіні
+V-Sync ⇒ Вертикальная синхронизация ⇒ Вертикальна синхронізація
+Frame Rate ⇒ Частота кадров ⇒ Частота кадрів
+Unlimited ⇒ Без лимита ⇒ Без ліміту
+show fps ⇒ показывать FPS ⇒ показувати FPS
+field of view (FOV) ⇒ угол обзора (FOV) ⇒ кут огляду (FOV)
+Headbob ⇒ Покачивание камеры ⇒ Похитування камери
+color descriptions ⇒ подписи цветов ⇒ підписи кольорів
+Show Control Hints ⇒ Подсказки по управлению ⇒ Підказки з керування
+Speedrun Timer ⇒ Таймер спидрана ⇒ Таймер спідрану
+Master volume ⇒ Общая громкость ⇒ Загальна гучність
+Music volume ⇒ Музыка ⇒ Музика
+SFX volume ⇒ Эффекты ⇒ Ефекти
+UI volume ⇒ Интерфейс ⇒ Інтерфейс
+Ambience volume ⇒ Окружение ⇒ Оточення
+voice chat volume ⇒ громкость голосового чата ⇒ гучність голосового чату
+enable voice chat ⇒ включить голосовой чат ⇒ увімкнути голосовий чат
+microphone ⇒ микрофон ⇒ мікрофон
+No Microphones Detected ⇒ Микрофон не найден ⇒ Мікрофон не знайдено
+Open Mic ⇒ Открытый микрофон ⇒ Відкритий мікрофон
+Open Mic Enabled: Your voice is played from your character. Press the voice chat key to toggle the walkie-talkie.\nOpen Mic Disabled: Hold the voice chat key to speak. The game decides whether the walkie-talkie is required. ⇒ Открытый микрофон включён: ваш голос звучит от персонажа, а клавиша голосового чата включает и выключает рацию.\nОткрытый микрофон выключен: чтобы говорить, удерживайте клавишу голосового чата. Игра сама решит, нужна ли рация. ⇒ Відкритий мікрофон увімкнено: ваш голос лунає від персонажа, а клавіша голосового чату вмикає й вимикає рацію.\nВідкритий мікрофон вимкнено: щоб говорити, утримуйте клавішу голосового чату. Гра сама вирішить, чи потрібна рація.
+Sensitivity ⇒ Чувствительность ⇒ Чутливість
+Invert look ⇒ Инверсия обзора ⇒ Інверсія огляду
+Always sprint ⇒ Всегда бежать ⇒ Завжди бігти
+Forward ⇒ Вперёд ⇒ Уперед
+Backward ⇒ Назад ⇒ Назад
+Left ⇒ Влево ⇒ Ліворуч
+Right ⇒ Вправо ⇒ Праворуч
+Interact ⇒ Взаимодействие ⇒ Взаємодія
+Sprint ⇒ Бег ⇒ Біг
+Zoom ⇒ Приближение ⇒ Наближення
+Flashlight ⇒ Фонарик ⇒ Ліхтарик
+Fire ⇒ Огонь ⇒ Вогонь
+Wave ⇒ Помахать ⇒ Помахати
+Dance ⇒ Танцевать ⇒ Танцювати
+Electrocute ⇒ Удар током ⇒ Удар струмом
+Voiceline ⇒ Реплика ⇒ Репліка
+left button ⇒ ЛКМ ⇒ ЛКМ
+right button ⇒ ПКМ ⇒ ПКМ
+On ⇒ Вкл. ⇒ Увімк.
+Off ⇒ Выкл. ⇒ Вимк.
+Reset to Defaults? ⇒ Сбросить настройки? ⇒ Скинути налаштування?
+Are you sure you want to reset to default settings? ⇒ Точно вернуть настройки по умолчанию? ⇒ Точно повернути типові налаштування?
+Reset Keybinds? ⇒ Сбросить клавиши? ⇒ Скинути клавіші?
+Are you sure you want to reset keybinds to their default settings? Note: This will only reset keybinds. ⇒ Точно вернуть клавиши по умолчанию? Остальные настройки не изменятся. ⇒ Точно повернути типові клавіші? Решта налаштувань не зміниться.
+## Отчёт об ошибке
+bug report ⇒ сообщить об ошибке ⇒ повідомити про помилку
+bug report submitted ⇒ отчёт отправлен ⇒ звіт надіслано
+Your bug report was successfully submitted. ⇒ <voffset=-1.9em>Ваш отчёт об ошибке отправлен. ⇒ <voffset=-1.9em>Ваш звіт про помилку надіслано.
+Something went wrong and your bug report was not sent. Please try again. ⇒ Что-то пошло не так, отчёт не отправлен. Попробуйте ещё раз. ⇒ Щось пішло не так, звіт не надіслано. Спробуйте ще раз.
+Please describe the issue (in detail). ⇒ Опишите проблему как можно подробнее. ⇒ Опишіть проблему якомога докладніше.
+We sincerely apologize for any inconvenience caused by the encountered issue and greatly value your report. Kindly provide a detailed description of the incident, including its location, nature, and any relevant details. ⇒ Просим прощения за неудобства и очень ценим ваш отчёт. Подробно опишите, что случилось и где, и добавьте всё, что может помочь. ⇒ Просимо вибачення за незручності й дуже цінуємо ваш звіт. Докладно опишіть, що сталося й де, і додайте все, що може допомогти.
+Error ⇒ Ошибка ⇒ Помилка
+## Титры
+CREDITS ⇒ АВТОРЫ ⇒ АВТОРИ
+THANK YOU FOR PLAYING ⇒ СПАСИБО ЗА ИГРУ ⇒ ДЯКУЄМО ЗА ГРУ
+THANK YOU ⇒ СПАСИБО ⇒ ДЯКУЄМО
+SPECIAL THANKS ⇒ ОСОБАЯ БЛАГОДАРНОСТЬ ⇒ ОКРЕМА ПОДЯКА
+VOICE ACTORS ⇒ ОЗВУЧКА ⇒ ОЗВУЧЕННЯ
+SOUND EFFECTS (SFX) ⇒ ЗВУКОВЫЕ ЭФФЕКТЫ ⇒ ЗВУКОВІ ЕФЕКТИ
+MUSIC & SOUNDTRACK ⇒ МУЗЫКА ⇒ МУЗИКА
+USER INTERFACE (UI) ⇒ ИНТЕРФЕЙС ⇒ ІНТЕРФЕЙС
+VISUAL EFFECTS (VFX) ⇒ ВИЗУАЛЬНЫЕ ЭФФЕКТЫ ⇒ ВІЗУАЛЬНІ ЕФЕКТИ
+3D MODELS & ENVIRONMENTS ⇒ 3D-МОДЕЛИ И ОКРУЖЕНИЕ ⇒ 3D-МОДЕЛІ ТА ОТОЧЕННЯ
+ANIMATIONS ⇒ АНИМАЦИЯ ⇒ АНІМАЦІЯ
+FONTS & TYPOGRAPHY ⇒ ШРИФТЫ ⇒ ШРИФТИ
+STEAM PAGE & PROMOTIONAL ART ⇒ СТРАНИЦА STEAM И РЕКЛАМНЫЕ ИЛЛЮСТРАЦИИ ⇒ СТОРІНКА STEAM І РЕКЛАМНІ ІЛЮСТРАЦІЇ
+GAME ENGINE ⇒ ДВИЖОК ⇒ РУШІЙ
+LEGAL NOTICE ⇒ ПРАВОВАЯ ИНФОРМАЦИЯ ⇒ ПРАВОВА ІНФОРМАЦІЯ
+Special thanks to our playtesters for their time, feedback, and dedication. ⇒ Особая благодарность тестировщикам за время, отзывы и преданность делу. ⇒ Окрема подяка тестувальникам за час, відгуки й відданість справі.
+Special thanks to our family, friends, colleagues, playtesters, and the Discord community for testing, sharing ideas, and providing valuable feedback to help make this game the best it can be.\n\nWe would also like to thank all asset creators, music composers, sound designers, and tool developers whose work helped bring this game to life. ⇒ Особая благодарность нашим семьям, друзьям, коллегам, тестировщикам и сообществу в Discord. Вы испытывали игру, делились идеями и отзывами и помогли сделать её настолько хорошей, насколько это возможно.\n\nСпасибо и всем авторам моделей, композиторам, звукорежиссёрам и разработчикам инструментов, чей труд помог оживить эту игру. ⇒ Окрема подяка нашим родинам, друзям, колегам, тестувальникам і спільноті в Discord. Ви випробовували гру, ділилися ідеями й відгуками та допомогли зробити її настільки доброю, наскільки це можливо.\n\nДякуємо й усім авторам моделей, композиторам, звукорежисерам і розробникам інструментів, чия праця допомогла оживити цю гру.
+© 2026 Deluded Games AB. All rights reserved.\nThis game and all associated content are the intellectual property of Deluded Games AB. Unauthorized reproduction, distribution, or modification is strictly prohibited. Third-party assets, including audio, models, and tools, remain the property of their respective creators and are used under license.\n\nIf you notice any missing credits, errors, or have concerns about asset usage, please contact us at contact@deludedgames.com. ⇒ @keep ⇒ @keep
+## Прочее
+Time: ⇒ Время: ⇒ Час:
+Last run: ⇒ Прошлый забег: ⇒ Минулий забіг:
+Now playing: NUMBER — PUZZLE ⇒ Сейчас: NUMBER – PUZZLE ⇒ Зараз: NUMBER – PUZZLE
+ACHIEVEMENT: I'M THE BUTCHER NOW ⇒ ДОСТИЖЕНИЕ: ТЕПЕРЬ МЯСНИК – Я ⇒ ДОСЯГНЕННЯ: ТЕПЕР М’ЯСНИК – Я
+Select... ⇒ Выбрать… ⇒ Вибрати…
+VERSION ⇒ ВЕРСИЯ ⇒ ВЕРСІЯ
+English ⇒ Английский ⇒ Англійська
+Spanish ⇒ Испанский ⇒ Іспанська
+Russian ⇒ Русский ⇒ Російська
+French ⇒ Французский ⇒ Французька
+German ⇒ Немецкий ⇒ Німецька
+Italian ⇒ Итальянский ⇒ Італійська
+Polish ⇒ Польский ⇒ Польська
+Dutch ⇒ Нидерландский ⇒ Нідерландська
+Swedish ⇒ Шведский ⇒ Шведська
+Norwegian ⇒ Норвежский ⇒ Норвезька
+Danish ⇒ Датский ⇒ Данська
+Finnish ⇒ Финский ⇒ Фінська
+## Комнаты морского боя: буква в скобках — координата, без неё загадка не решается
+armory ⇒ арсенал (A) ⇒ арсенал (A)
+battlestation ⇒ боевой пост (B) ⇒ бойовий пост (B)
+command ⇒ командный пункт (C) ⇒ командний пункт (C)
+deckhouse ⇒ палубная рубка (D) ⇒ палубна рубка (D)
+engineroom ⇒ машинный зал (E) ⇒ машинна зала (E)
+firecontrol ⇒ управление огнём (F) ⇒ керування вогнем (F)
+gunroom ⇒ оружейная (G) ⇒ збройова (G)
+harbor ⇒ гавань (H) ⇒ гавань (H)
+inferno ⇒ преисподняя (I) ⇒ пекло (I)
+jury ⇒ зал присяжных (J) ⇒ зала присяжних (J)
+## Добавлено после проверки экранов
+enter password... ⇒ введите пароль… ⇒ введіть пароль…
+SELECT START ⇒ ОТКУДА НАЧАТЬ ⇒ ЗВІДКИ ПОЧАТИ
+Disabled ⇒ нет ⇒ немає
+Middle Button ⇒ колесо ⇒ коліщатко
+Space ⇒ пробел ⇒ пробіл
+Left Shift ⇒ левый Shift ⇒ лівий Shift
+Right Shift ⇒ правый Shift ⇒ правий Shift
+Left Control ⇒ левый Ctrl ⇒ лівий Ctrl
+Right Control ⇒ правый Ctrl ⇒ правий Ctrl
+Left Alt ⇒ левый Alt ⇒ лівий Alt
+Right Alt ⇒ правый Alt ⇒ правий Alt
+Up Arrow ⇒ стрелка вверх ⇒ стрілка вгору
+Down Arrow ⇒ стрелка вниз ⇒ стрілка вниз
+Left Arrow ⇒ стрелка влево ⇒ стрілка вліво
+Right Arrow ⇒ стрелка вправо ⇒ стрілка вправо
+GET THE FULL GAME ⇒ КУПИТЬ ПОЛНУЮ ИГРУ ⇒ КУПИТИ ПОВНУ ГРУ
+The demo ends here... but the nightmare continues in the full game.\nAvailable now, don’t miss out! ⇒ Демоверсия на этом кончается… но кошмар продолжается в полной игре.\nОна уже вышла, не пропустите! ⇒ Демоверсія на цьому закінчується… але жах триває в повній грі.\nВона вже вийшла, не проґавте!
+Hold X to interact. ⇒ Удерживайте X, чтобы взаимодействовать. ⇒ Утримуйте X, щоб взаємодіяти.
+Hold X to sprint. ⇒ Удерживайте X, чтобы бежать. ⇒ Утримуйте X, щоб бігти.
+Hold X to zoom. ⇒ Удерживайте X, чтобы приблизить. ⇒ Утримуйте X, щоб наблизити.
+## Сообщения из кода игры: окна, ошибки, подключение
+Your playmate has disconnected. The server is shutting down in X seconds. ⇒ Напарник отключился. Игра закроется через X с. ⇒ Напарник від’єднався. Гра закриється через X с.
+Your playmate has disconnected. The server is shutting down in X ⇒ Напарник отключился. Игра закроется через X ⇒ Напарник від’єднався. Гра закриється через X
+Are you sure you want to change to X?\nReverting to previous resolution in NUMBER seconds... ⇒ Оставить разрешение X?\nПрежнее вернётся через NUMBER с… ⇒ Залишити роздільну здатність X?\nПопередня повернеться через NUMBER с…
+Change Resolution? ⇒ Сменить разрешение? ⇒ Змінити роздільну здатність?
+Please ensure that you enter a valid game name. ⇒ Введите подходящее название игры. ⇒ Введіть коректну назву гри.
+Please ensure that a password is provided. ⇒ Введите пароль. ⇒ Введіть пароль.
+You cannot use profanity in your game name ⇒ В названии игры нельзя использовать брань ⇒ У назві гри не можна вживати лайку
+Name can't be empty ⇒ Введите название ⇒ Введіть назву
+Creating Lobby... ⇒ Создание лобби… ⇒ Створення лобі…
+There was an error trying to join lobby X ⇒ Не удалось войти в лобби.\nX ⇒ Не вдалося ввійти до лобі.\nX
+Tried to create lobby but it failed. ⇒ Не удалось создать лобби. ⇒ Не вдалося створити лобі.
+Room doesn't exist. ⇒ Такой комнаты нет. ⇒ Такої кімнати немає.
+The room is full. ⇒ В комнате нет мест. ⇒ У кімнаті немає місць.
+You are not allowed to enter this room. ⇒ Вам нельзя войти в эту комнату. ⇒ Вам не можна ввійти до цієї кімнати.
+You cannot enter this room due to limitations. ⇒ Ограничения не дают войти в эту комнату. ⇒ Обмеження не дають увійти до цієї кімнати.
+You are banned from this room. ⇒ Вам закрыт вход в эту комнату. ⇒ Вам закрито вхід до цієї кімнати.
+You are community banned and cannot enter this room. ⇒ Вход закрыт: на вашем аккаунте блокировка сообщества Steam. ⇒ Вхід закрито: на вашому акаунті блокування спільноти Steam.
+You have blocked a member in this room. ⇒ В комнате есть игрок, которого вы заблокировали. ⇒ У кімнаті є гравець, якого ви заблокували.
+A member in this room has blocked you. ⇒ Игрок из этой комнаты вас заблокировал. ⇒ Гравець із цієї кімнати вас заблокував.
+Clan rooms are currently disabled. ⇒ Комнаты групп сейчас отключены. ⇒ Кімнати груп зараз вимкнено.
+An error occurred while entering the room. ⇒ При входе в комнату произошла ошибка. ⇒ Під час входу до кімнати сталася помилка.
+Unknown room enter status. ⇒ Неизвестная ошибка входа. ⇒ Невідома помилка входу.
+Something went wrong ⇒ Что-то пошло не так ⇒ Щось пішло не так
+Failed to connect to server. ⇒ Не удалось подключиться к серверу. ⇒ Не вдалося під’єднатися до сервера.
+Disconnected due to X ⇒ Соединение разорвано: X ⇒ З’єднання розірвано: X
+Server Shutdown ⇒ Сервер закрыт ⇒ Сервер закрито
+Invite from X ⇒ Приглашение от X ⇒ Запрошення від X
+Error: Please make a selection ⇒ Сначала выберите вариант ⇒ Спершу виберіть варіант
+Waiting for input... ⇒ Нажмите клавишу… ⇒ Натисніть клавішу…
+Any Key ⇒ любая клавиша ⇒ будь-яка клавіша
+Searching for games... ⇒ Поиск игр… ⇒ Пошук ігор…
+Search.... ⇒ поиск… ⇒ пошук…
+Electrocution is on cooldown. ⇒ Ошейник ещё заряжается. ⇒ Нашийник іще заряджається.
+HIT ⇒ ПОПАДАНИЕ ⇒ ВЛУЧАННЯ
+MISS ⇒ МИМО ⇒ ПОВЗ
+ALREADY HIT ⇒ УЖЕ СТРЕЛЯЛИ ⇒ ВЖЕ СТРІЛЯЛИ
+LMB ⇒ ЛКМ ⇒ ЛКМ
+RMB ⇒ ПКМ ⇒ ПКМ
+MMB ⇒ СКМ ⇒ СКМ
+Watch The Puppet Show ⇒ Посмотрите кукольный спектакль ⇒ Подивіться лялькову виставу
+Error detected ⇒ Обнаружена ошибка ⇒ Виявлено помилку
+Error copied succesfully! ⇒ Ошибка скопирована! ⇒ Помилку скопійовано!
+M (hide) ⇒ M (скрыть) ⇒ M (сховати)
+N (copy error) ⇒ N (копировать ошибку) ⇒ N (копіювати помилку)
+B (copy all errors) ⇒ B (копировать все ошибки) ⇒ B (копіювати всі помилки)
+## Смерть, ещё шутки
+A for effort, but an F for execution. ⇒ За старание пять, за исполнение два. ⇒ За старання п’ять, за виконання два.
+Somewhere, the NPCs are taking notes from that move. ⇒ Где-то NPC уже конспектируют этот ход. ⇒ Десь NPC уже конспектують цей хід.
+That was a very patient approach to danger. ⇒ Очень терпеливый подход к опасности. ⇒ Дуже терплячий підхід до небезпеки.
+They say practice makes perfect. You must be the exception. ⇒ Говорят, опыт ведёт к совершенству. Видимо, ты исключение. ⇒ Кажуть, досвід веде до досконалості. Мабуть, ти виняток.
+Well, that was almost impressive. ⇒ Что ж, это было почти впечатляюще. ⇒ Що ж, це було майже вражаюче.
